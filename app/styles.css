@@ -292,3 +292,4 @@ input[type=file]::file-selector-button:hover{border-color:var(--gold)}
 .player iframe{flex:1;width:100%;border:0;background:#000}
 body.playing-web #updBtn{display:none}
 @media (max-width:760px){#updCard{left:12px;right:12px;width:auto;bottom:84px}#updBtn{top:calc(8px + env(safe-area-inset-top));right:8px}}
+.ghcode{font:700 34px/1.2 monospace;letter-spacing:6px;text-align:center;padding:14px;margin:12px 0;background:rgba(212,175,55,.12);border:2px dashed #d4af37;border-radius:12px;user-select:text;-webkit-user-select:text}
